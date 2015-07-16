@@ -18,3 +18,4 @@
 * Project configurer to easily setup/import Java project
   - select correct backend (Maven, Gradle, etc.)
   - generate JDEE configuration file
+* Consider automatic releases (to ELPA if possible)
