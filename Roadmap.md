@@ -9,3 +9,12 @@
 * Setup project from Maven
 
     implement a Maven backend for the project API
+
+* Show javadocs inside Emacs
+* Run JUnit tests
+* Run TestNG tests
+* Run Spock tests
+* Detect JDK available in system (auto setup jde-jdk-registry)
+* Project configurer to easily setup/import Java project
+  - select correct backend (Maven, Gradle, etc.)
+  - generate JDEE configuration file
