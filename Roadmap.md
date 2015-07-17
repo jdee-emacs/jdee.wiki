@@ -19,3 +19,4 @@
   - select correct backend (Maven, Gradle, etc.)
   - generate JDEE configuration file
 * Consider automatic releases (to ELPA if possible)
+* Do code completion over autocomplete and/or company instead of own mechanism
