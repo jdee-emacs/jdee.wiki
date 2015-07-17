@@ -20,3 +20,4 @@
   - generate JDEE configuration file
 * Consider automatic releases (to ELPA if possible)
 * Do code completion using autocomplete and/or company instead of own mechanism
+* Show method args using eldoc-mode
