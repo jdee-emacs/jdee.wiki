@@ -21,3 +21,4 @@
 * Consider automatic releases (to ELPA if possible)
 * Do code completion using autocomplete and/or company instead of own mechanism
 * Show method args using eldoc-mode
+* Move from beanshell to clojure (maybe via nrepl or otherwise add dependency to Cider)
