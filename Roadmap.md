@@ -22,3 +22,4 @@
 * Do code completion using autocomplete and/or company instead of own mechanism
 * Show method args using eldoc-mode
 * Move from beanshell to clojure (maybe via nrepl or otherwise add dependency to Cider)
+* Support for Java 9 (no rt.jar, must use filesystem interface documented in JEP 220)
